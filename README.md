@@ -12,7 +12,7 @@ This repository is the working source of truth for the RNDigital visual identity
 - Positioning: strategic, technology-led, precise and future-facing.
 
 ## Repository map
-- `brand/` — editable SVG master marks, PNG exports, brand guide and design tokens.
+- `brand/` — editable SVG master marks, brand guide and design tokens.
 - `website-preview/` — independent multi-page HTML/CSS/JS preview for review only.
 - `docs/` — migration audit and release notes.
 
@@ -27,7 +27,7 @@ This repository is the working source of truth for the RNDigital visual identity
 | Muted text | `#64748B` |
 
 ## Status
-This is a **conceptual review release**, not final brand approval. The logo's Persian lettering still needs conversion to paths and visual checks at real sizes. Website preview content is not a production website.
+This is a **conceptual review release**, not final brand approval. The logo's Persian lettering still needs conversion to paths and visual checks at real sizes. Website preview content is not a production website. The repository currently tracks editable SVG masters; PNG exports remain in the local brand-kit folder and can be added in a later binary-asset pass.
 
 ## Safety / publishing boundary
 - No production website files, domain settings, DNS, or Cloudflare deployment are changed by this repository update.
