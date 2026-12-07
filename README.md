@@ -36,5 +36,12 @@ This is a **conceptual review release**, not final brand approval. The logo's Pe
 - News is illustrative/draft content, not a live feed.
 - Privacy text is a draft and must match the eventual real data flows before publication.
 
+## Preview files
+- [Home page HTML](website-preview/index.html)
+- [Stylesheet CSS](website-preview/styles.css)
+- [JavaScript](website-preview/app.js)
+- [Brand guidelines](brand/RNDigital-Brand-Guidelines-fa.md)
+- [Migration audit](docs/RNDigital-Site-Migration-Audit-fa.md)
+
 ## Open in browser
-Open `website-preview/index.html` locally. Keep the adjacent `brand/` directory in place so relative logo references work.
+Download the complete repository ZIP, extract it, then open `website-preview/index.html`. Do not open the HTML file alone from GitHub's source viewer: GitHub displays source code there and does not render the CSS preview. Keep the `brand/` folder beside `website-preview/` so relative logo paths resolve.
